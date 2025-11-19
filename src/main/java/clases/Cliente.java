@@ -2,31 +2,27 @@ package clases;
 
 public class Cliente {
 
-    int id_cliente;
+    int id;
     String nombre;
-    String email;
+    String correo;
     String telefono;
-    int id_tipo_documento;
-    String num_documento;
 
     public Cliente() {
     }
 
-    public Cliente(int id_cliente, String nombre, String email, String telefono, int id_tipo_documento, String num_documento) {
-        this.id_cliente = id_cliente;
+    public Cliente(int id, String nombre, String correo, String telefono) {
+        this.id = id;
         this.nombre = nombre;
-        this.email = email;
+        this.correo = correo;
         this.telefono = telefono;
-        this.id_tipo_documento = id_tipo_documento;
-        this.num_documento = num_documento;
     }
 
-    public int getId_cliente() {
-        return id_cliente;
+    public int getId() {
+        return id;
     }
 
-    public void setId_cliente(int id_cliente) {
-        this.id_cliente = id_cliente;
+    public void setId(int id) {
+        this.id = id;
     }
 
     public String getNombre() {
@@ -37,12 +33,12 @@ public class Cliente {
         this.nombre = nombre;
     }
 
-    public String getEmail() {
-        return email;
+    public String getCorreo() {
+        return correo;
     }
 
-    public void setEmail(String email) {
-        this.email = email;
+    public void setCorreo(String correo) {
+        this.correo = correo;
     }
 
     public String getTelefono() {
@@ -52,21 +48,4 @@ public class Cliente {
     public void setTelefono(String telefono) {
         this.telefono = telefono;
     }
-
-    public int getId_tipo_documento() {
-        return id_tipo_documento;
-    }
-
-    public void setId_tipo_documento(int id_tipo_documento) {
-        this.id_tipo_documento = id_tipo_documento;
-    }
-
-    public String getNum_documento() {
-        return num_documento;
-    }
-
-    public void setNum_documento(String num_documento) {
-        this.num_documento = num_documento;
-    }
-
 }
